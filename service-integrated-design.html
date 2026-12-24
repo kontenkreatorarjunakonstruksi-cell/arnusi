@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Integrated Design &amp; Kalkulator KDB/KLB/GSB — ARNUSI.STUDIO</title>
+  <meta name="description"
+    content="Layanan perencanaan arsitektur, interior, gambar kerja (DED), dan kalkulator otomatis KDB, KLB, KDH, GSB untuk persyaratan awal PBG/IMB." />
+  <meta name="theme-color" content="#252722" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&family=Belleza&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Pinyon+Script&family=Tenor+Sans&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/images/logo/arnusi-favicon.png" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+  <div class="custom-cursor" id="customCursor" aria-hidden="true">
+    <div class="custom-cursor__dot"></div>
+    <div class="custom-cursor__ring"><span class="custom-cursor__label" id="cursorLabel"></span></div>
+  </div>
+
+  <header class="site-header is-scrolled" id="siteHeader" data-solid-header="true">
+    <div class="site-header__inner container">
+      <a href="index.html" class="brand-logo"><img src="assets/images/logo/arnusi-mark-light.png" alt="ARNUSI.STUDIO"
+          class="brand-logo__mark" /><span class="brand-logo__text"><span
+            class="brand-logo__title">ARNUSI<span>.STUDIO</span></span><span class="brand-logo__sub">Arjuna Nusantara
+            Konstruksi</span></span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html" class="site-nav__link">HOME</a>
+        <a href="about.html" class="site-nav__link">ABOUT</a>
+        <a href="services.html" class="site-nav__link is-active">SERVICES</a>
+        <a href="portfolio.html" class="site-nav__link">PORTFOLIO</a>
+        <a href="contact.html" class="site-nav__link">CONTACT</a>
+      </nav>
+      <div class="site-header__actions">
+        <a href="#pbgCalculatorForm" class="btn-header magnetic"><span>KALKULATOR PBG</span></a>
+        <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-expanded="false"
+          aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__backdrop" data-close-menu></div>
+    <div class="mobile-menu__panel">
+      <div class="mobile-menu__top"><span class="mobile-menu__eyebrow">MENU</span><button class="mobile-menu__close"
+          type="button" data-close-menu>&times;</button></div>
+      <nav class="mobile-menu__links"><a href="index.html"><span class="num">00</span> HOME</a><a
+          href="about.html"><span class="num">01</span> ABOUT</a><a href="services.html"><span class="num">02</span>
+          SERVICES</a><a href="portfolio.html"><span class="num">03</span> PORTFOLIO</a><a href="contact.html"><span
+            class="num">04</span> CONTACT</a></nav>
+      <div class="mobile-menu__footer"><a href="contact.html" class="btn btn--primary btn--full">BOOK A PRIVATE
+          CONSULTATION</a></div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <img src="assets/images/services/service-design.jpg" alt="Integrated Design ARNUSI.STUDIO"
+        class="page-hero__bg" />
+      <div class="page-hero__overlay"></div>
+      <div class="container">
+        <nav class="page-hero__breadcrumb"><a href="index.html">Home</a><span>/</span><a
+            href="services.html">Services</a><span>/</span><span>Integrated Design</span></nav>
+        <div class="section-eyebrow section-eyebrow--light"><span class="eyebrow-index">01</span><span
+            class="eyebrow-rule"></span><span class="eyebrow-text">SERVICE DETAIL · END-TO-END</span></div>
+        <h1 class="page-hero__title">Integrated <em class="font-script hero__script">Design.</em></h1>
+        <p class="page-hero__desc">Perencanaan arsitektur, interior, visualisasi 3D, gambar kerja (DED), RAB, serta
+          simulasi otomatis KDB, KLB, KDH &amp; GSB untuk persiapan persyaratan PBG/IMB.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-bottom:2.5rem;">
+      <div class="container">
+        <div class="service-quick-nav">
+          <a href="services.html">← Semua Layanan</a>
+          <a href="service-integrated-design.html" class="is-active">01 · Integrated Design</a>
+          <a href="service-contractor.html">02 · Contractor</a>
+          <a href="service-project-management.html">03 · Project Management</a>
+          <a href="service-maintenance.html">04 · Maintenance</a>
+        </div>
+
+        <div class="section-header">
+          <div class="section-eyebrow"><span class="eyebrow-index">E2E</span><span class="eyebrow-rule"></span><span
+              class="eyebrow-text">ALUR KERJA END-TO-END</span></div>
+          <h2 class="section-title section-title--compact">Dari Sketsa Konsep Hingga Gambar Siap Bangun.</h2>
+        </div>
+        <div class="e2e-grid" id="e2eRoadmapGrid" data-service-id="integrated-design"></div>
+      </div>
+    </section>
+
+    <!-- PAKET HARGA INTEGRATED DESIGN -->
+    <section class="section section--sand" id="design-packages">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow"><span class="eyebrow-index">PACKAGES</span><span
+              class="eyebrow-rule"></span><span class="eyebrow-text">PAKET LAYANAN DESAIN</span></div>
+          <h2 class="section-title section-title--compact">Pilih Paket Sesuai Luas <em
+              class="font-script script-inline">Bangunan.</em></h2>
+          <p class="section-header__desc">Seluruh paket mendapatkan benefit yang sama lengkapnya — perbedaan hanya pada
+            <em>scope of work</em> yang menyesuaikan luas area bangunan yang didesain.
+          </p>
+        </div>
+
+        <div class="packages-grid packages-grid--3">
+          <!-- 1. PAKET ARCHILITE -->
+          <article class="package-card reveal-up">
+            <span class="package-card__tag">PAKET 01</span>
+            <h3 class="package-card__title">PAKET ARCHILITE</h3>
+            <div class="package-card__price-wrap">
+              <span class="package-card__prefix">Harga Flat (Tanpa Hitung /m²)</span>
+              <div class="package-card__price">Rp 2.500.000</div>
+            </div>
+            <p class="package-card__cond">Syarat: Luas bangunan &lt; 60 m²</p>
+            <ul class="package-card__benefits">
+              <li>3D Drawings (Exterior dan Interior)</li>
+              <li>Rencana Anggaran Biaya (RAB)</li>
+              <li>For Construction Drawings (Gambar Kerja)</li>
+            </ul>
+            <button type="button" class="btn btn--outline-dark btn--full"
+              data-select-package="PAKET ARCHILITE — Rp 2,5jt (< 60 m²)" data-select-target="idPackage"
+              data-scroll-to="pbgCalculatorForm">PILIH ARCHILITE →</button>
+          </article>
+
+          <!-- 2. PAKET KONSEP -->
+          <article class="package-card package-card--featured reveal-up" data-delay="90">
+            <span class="package-card__tag">PAKET 02 · POPULER</span>
+            <h3 class="package-card__title">PAKET KONSEP</h3>
+            <div class="package-card__price-wrap">
+              <span class="package-card__prefix">Tarif Per Meter Persegi</span>
+              <div class="package-card__price">Rp 55.000 <small>/ m²</small></div>
+            </div>
+            <p class="package-card__cond">Syarat: Luas bangunan &gt; 61 – &lt; 150 m²</p>
+            <ul class="package-card__benefits">
+              <li>3D Drawings (Exterior dan Interior)</li>
+              <li>Rencana Anggaran Biaya (RAB)</li>
+              <li>For Construction Drawings (Gambar Kerja)</li>
+            </ul>
+            <button type="button" class="btn btn--cream btn--full"
+              data-select-package="PAKET KONSEP — Rp 55rb/m² (61–150 m²)" data-select-target="idPackage"
+              data-scroll-to="pbgCalculatorForm">PILIH KONSEP →</button>
+          </article>
+
+          <!-- 3. PAKET LENGKAP -->
+          <article class="package-card reveal-up" data-delay="180">
+            <span class="package-card__tag">PAKET 03</span>
+            <h3 class="package-card__title">PAKET LENGKAP</h3>
+            <div class="package-card__price-wrap">
+              <span class="package-card__prefix">Tarif Per Meter Persegi</span>
+              <div class="package-card__price">Rp 85.000 <small>/ m²</small></div>
+            </div>
+            <p class="package-card__cond">Syarat: Luas bangunan &gt; 150 m²</p>
+            <ul class="package-card__benefits">
+              <li>3D Drawings (Exterior dan Interior)</li>
+              <li>Rencana Anggaran Biaya (RAB)</li>
+              <li>For Construction Drawings (Gambar Kerja)</li>
+            </ul>
+            <button type="button" class="btn btn--outline-dark btn--full"
+              data-select-package="PAKET LENGKAP — Rp 85rb/m² (> 150 m²)" data-select-target="idPackage"
+              data-scroll-to="pbgCalculatorForm">PILIH LENGKAP →</button>
+          </article>
+        </div>
+
+        <div class="survey-notice reveal-up">
+          <span class="survey-notice__icon" aria-hidden="true">i</span>
+          <div>
+            <strong>Informasi Biaya Survey:</strong> Layanan survey lokasi <strong>tidak gratis</strong>. Biaya survey
+            disesuaikan dengan jarak dan lokasi proyek yang dikunjungi, dan akan diinformasikan terlebih dahulu sebelum
+            jadwal kunjungan disepakati.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KALKULATOR OTOMATIS KDB, KLB, KDH, GSB + FORM INTEGRATED DESIGN -->
+    <section class="section" id="calculator-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow"><span class="eyebrow-index">PBG / IMB</span><span
+              class="eyebrow-rule"></span><span class="eyebrow-text">SMART DESIGN BRIEF &amp; AUTO-CALCULATOR</span>
+          </div>
+          <h2 class="section-title section-title--compact">Simulasi Awal KDB, KLB, KDH, GSB </h2>
+          <p class="section-header__desc">Masukkan ukuran lahan dan lebar jalan di depan lokasi Anda. Sistem otomatis
+            menghitung estimasi intensitas bangunan untuk bahan diskusi awal persyaratan PBG/IMB.</p>
+        </div>
+
+        <div class="calc-layout">
+          <!-- Left: Form Input Integrated Design -->
+          <div class="form-card">
+            <div class="form-card__header">
+              <span class="form-card__eyebrow">INTEGRATED DESIGN · PROJECT BRIEF</span>
+              <h3>Data Lahan &amp; Kebutuhan Desain</h3>
+            </div>
+            <form id="pbgCalculatorForm" data-wa-form data-include-pbg="true"
+              data-form-title="Integrated Design (+ Simulasi PBG/IMB)" novalidate>
+              <div class="form-grid">
+                <div class="form-group form-group--full"><label for="idPackage">Paket Desain Pilihan
+                    <span>*</span></label>
+                  <select id="idPackage" name="idPackage" data-wa-label="Paket Pilihan" required>
+                    <option value="" disabled selected>Pilih paket desain</option>
+                    <option value="PAKET ARCHILITE — Rp 2,5jt (< 60 m²)">PAKET ARCHILITE — Rp 2,5jt flat (&lt; 60 m²)
+                    </option>
+                    <option value="PAKET KONSEP — Rp 55rb/m² (61–150 m²)">PAKET KONSEP — Rp 55rb/m² (&gt; 61 – &lt; 150
+                      m²)</option>
+                    <option value="PAKET LENGKAP — Rp 85rb/m² (> 150 m²)">PAKET LENGKAP — Rp 85rb/m² (&gt; 150 m²)
+                    </option>
+                  </select>
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-group"><label for="idName">Nama Lengkap <span>*</span></label><input type="text"
+                    id="idName" name="idName" data-wa-label="Nama" placeholder="Nama Anda" required /><span
+                    class="form-error"></span></div>
+                <div class="form-group"><label for="idWa">Nomor WhatsApp <span>*</span></label><input type="tel"
+                    id="idWa" name="idWa" data-wa-label="Nomor WhatsApp" placeholder="0812-3456-7890" required /><span
+                    class="form-error"></span></div>
+                <div class="form-group form-group--full"><label for="idLocation">Lokasi Lahan / Alamat Proyek
+                    <span>*</span></label><input type="text" id="idLocation" name="idLocation"
+                    data-wa-label="Lokasi Proyek" placeholder="Contoh: Pagedangan, Kab. Tangerang, Banten"
+                    required /><span class="form-error"></span></div>
+
+                <div class="form-group"><label for="calcLandArea">Luas Lahan (m²) <span>*</span></label><input
+                    type="number" id="calcLandArea" name="calcLandArea" data-wa-label="Luas Lahan (m²)" min="10"
+                    step="1" value="160" required /><span class="form-error"></span></div>
+                <div class="form-group"><label for="calcRoadWidth">Lebar Jalan / ROW Depan (m)
+                    <span>*</span></label><input type="number" id="calcRoadWidth" name="calcRoadWidth"
+                    data-wa-label="Lebar Jalan Depan (m)" min="0" step="0.5" value="7" required /><span
+                    class="form-error"></span></div>
+
+                <div class="form-group"><label for="calcZone">Peruntukan / Zona Lahan</label>
+                  <select id="calcZone" name="calcZone" data-wa-label="Zona Lahan">
+                    <option value="hunian-sedang" selected>Hunian Sedang (KDB 60% · KLB 1.2)</option>
+                    <option value="hunian-rendah">Hunian Rendah (KDB 40% · KLB 0.8)</option>
+                    <option value="hunian-padat">Hunian Padat (KDB 70% · KLB 1.8)</option>
+                    <option value="komersial">Komersial / Ruko (KDB 70% · KLB 2.4)</option>
+                    <option value="custom">Custom (Isi Sendiri Sesuai KRK)</option>
+                  </select>
+                </div>
+                <div class="form-group"><label for="calcFloors">Rencana Jumlah Lantai</label><input type="number"
+                    id="calcFloors" name="calcFloors" data-wa-label="Rencana Lantai" min="1" max="10" value="2" /></div>
+
+                <div class="form-group"><label for="calcKdbInput">KDB (%)</label><input type="number" id="calcKdbInput"
+                    name="calcKdbInput" data-skip-wa="true" min="1" max="100" step="1" value="60" /></div>
+                <div class="form-group"><label for="calcKlbInput">KLB (Rasio)</label><input type="number"
+                    id="calcKlbInput" name="calcKlbInput" data-skip-wa="true" min="0.1" max="20" step="0.1"
+                    value="1.2" /></div>
+                <div class="form-group form-group--full"><label for="calcKdhInput">KDH / Ruang Terbuka Hijau Minimal
+                    (%)</label><input type="number" id="calcKdhInput" name="calcKdhInput" data-skip-wa="true" min="0"
+                    max="100" step="1" value="20" /></div>
+
+                <div class="form-group form-group--full"><label for="idNotes">Kebutuhan Ruang &amp; Gaya Arsitektur
+                    <span class="label-opt">(Opsional)</span></label><textarea id="idNotes" name="idNotes"
+                    data-wa-label="Kebutuhan Ruang" rows="3"
+                    placeholder="Contoh: 4 kamar tidur, carport 2 mobil, gaya modern tropis, butuh bantuan gambar PBG..."></textarea>
+                </div>
+              </div>
+              <div class="form-status"></div>
+              <button type="submit" class="btn btn--dark btn--full">
+                <span class="btn-label">KIRIM BRIEF &amp; HASIL PBG </span>
+                <span class="btn-spinner"></span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Right: Live Auto-Calculation Results -->
+          <aside class="calc-results" aria-live="polite">
+            <span class="calc-results__eyebrow">HASIL HITUNG OTOMATIS</span>
+            <h3>Estimasi Intensitas Bangunan (PBG / IMB)</h3>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric__label">KDB (KOEF. DASAR)</span>
+                <span class="calc-metric__value" id="outKdb">60%</span>
+                <span class="calc-metric__sub" id="outKdbArea">Maks. tapak lantai dasar 96 m²</span>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric__label">KLB (KOEF. LANTAI)</span>
+                <span class="calc-metric__value" id="outKlb">1,2</span>
+                <span class="calc-metric__sub" id="outKlbArea">Maks. total luas lantai 192 m²</span>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric__label">KDH (HIJAU MIN.)</span>
+                <span class="calc-metric__value" id="outKdh">20%</span>
+                <span class="calc-metric__sub" id="outKdhArea">Min. ruang hijau 32 m²</span>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric__label">ESTIMASI GSB</span>
+                <span class="calc-metric__value" id="outGsb">± 4,5 m</span>
+                <span class="calc-metric__sub" id="outGsbNote">Estimasi dari tepi/as jalan (ROW 7 m)</span>
+              </div>
+              <div class="calc-metric" style="grid-column:1 / -1;">
+                <span class="calc-metric__label">REKOMENDASI MASSA &amp; KETINGGIAN</span>
+                <span class="calc-metric__value" id="outMaxFloors">2 Lantai</span>
+                <span class="calc-metric__sub" id="outHeightNote">Rencana 2 lantai · Est. tinggi ± 8,4 m</span>
+              </div>
+            </div>
+
+            <div class="calc-checklist">
+              <h4>CHECKLIST AWAL DOKUMEN PBG / IMB</h4>
+              <ul>
+                <li>Sertifikat Tanah (SHM / SHGB)</li>
+                <li>KTP &amp; NPWP Pemilik Lahan</li>
+                <li>KRK / ITR dari Dinas Tata Ruang</li>
+                <li>Gambar Rencana Arsitektur</li>
+                <li>Perhitungan &amp; Gambar Struktur</li>
+                <li>Gambar Sistem MEP &amp; Sanitasi</li>
+              </ul>
+            </div>
+
+            <p class="calc-disclaimer">
+              * Catatan Penting: Hasil kalkulator di atas merupakan <strong>estimasi awal</strong> untuk keperluan
+              briefing desain. Nilai resmi KDB, KLB, KDH, dan GSB tetap wajib mengacu pada <strong>KRK/ITR &amp; RDTR
+                Kabupaten/Kota setempat</strong> (seperti SIMBG).
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand"><a href="index.html" class="brand-logo"><img
+              src="assets/images/logo/arnusi-mark-light.png" alt="ARNUSI.STUDIO" class="brand-logo__mark" /><span
+              class="brand-logo__text"><span class="brand-logo__title">ARNUSI<span>.STUDIO</span></span><span
+                class="brand-logo__sub">Arjuna Nusantara Konstruksi</span></span></a>
+          <p class="footer__tagline">Timeless Design. Structural Excellence. Built with Integrity.</p>
+        </div>
+        <div class="footer__col">
+          <h4>QUICK LINKS</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>OUR SERVICES</h4>
+          <ul>
+            <li><a href="service-integrated-design.html">01 — Integrated Design</a></li>
+            <li><a href="service-contractor.html">02 — Contractor</a></li>
+            <li><a href="service-project-management.html">03 — Project Management</a></li>
+            <li><a href="service-maintenance.html">04 — Maintenance</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>CONTACT</h4>
+          <ul>
+            <li><a href="https://wa.me/6285183382962" target="_blank" rel="noopener">+62 851-8338-2962</a></li>
+            <li><a href="https://www.instagram.com/arjuna_konstruksi/" target="_blank"
+                rel="noopener">@arjuna_konstruksi</a></li>
+            <li class="footer__location">Perumahan Medang Lestari, kel. Medang, Kec. Pagedangan, Banten.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">Copyright &copy; 2026 ARNUSI.STUDIO — Arjuna Nusantara Konstruksi.</p>
+        <div class="footer__legal"><a href="services.html" class="footer__legal-btn">← Semua Layanan</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-dock"><a href="https://wa.me/6285183382962" target="_blank" rel="noopener" class="floating-wa"
+      aria-label="WhatsApp"><span class="floating-wa__tooltip">Chat with ARNUSI</span><span
+        class="floating-wa__pulse"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+        <path
+          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg></a><button type="button" class="floating-top" id="backToTop" aria-label="Back to top"><svg width="18"
+        height="18" viewBox="0 0 18 18" fill="none">
+        <path d="M9 14V4M9 4L4 9M9 4L14 9" stroke="currentColor" stroke-width="1.4" />
+      </svg></button></div>
+  <div class="mobile-sticky-cta"><a href="https://wa.me/6285183382962" target="_blank" rel="noopener"
+      class="mobile-sticky-cta__wa">WhatsApp</a><a href="#pbgCalculatorForm" class="mobile-sticky-cta__book">Hitung PBG
+      →</a></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>
