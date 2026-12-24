@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none">
+  <rect x="2" y="8" width="48" height="48" stroke="#F8EDD9" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M14 46L26 19L38 46" stroke="#F8EDD9" stroke-width="1.9"/>
+  <path d="M18.5 36.5H33.5" stroke="#A58B68" stroke-width="1.5"/>
+  <line x1="10" y1="46" x2="42" y2="46" stroke="#A58B68" stroke-width="1.2"/>
+  <text x="64" y="34" fill="#F8EDD9" font-family="Tenor Sans, sans-serif" font-size="22" letter-spacing="4">ARNUSI<tspan fill="#A58B68">.STUDIO</tspan></text>
+  <text x="65" y="48" fill="#F8EDD9" fill-opacity="0.65" font-family="Arimo, sans-serif" font-size="8.2" letter-spacing="2.4">ARJUNA NUSANTARA KONSTRUKSI</text>
+</svg>

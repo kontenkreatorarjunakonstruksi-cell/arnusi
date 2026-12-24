@@ -1,0 +1,17 @@
+﻿FOLDER PORTFOLIO: project-09
+Nama Proyek : Project 09 — Siap Diisi
+Kategori    : Renovation
+Lokasi      : Lokasi Proyek
+Tahun       : 2026
+Luas Area   : ± ... m²
+
+Deskripsi Singkat:
+(Tuliskan deskripsi singkat konsep arsitektur, tantangan lapangan, atau hasil pembangunan proyek ini.)
+
+Cara Upload Gambar:
+Letakkan foto-foto proyek di folder ini dengan nama berurutan:
+- 01.jpg (cover utama)
+- 02.jpg
+- 03.jpg
+- 04.jpg (dst. sesuai jumlah foto)
+Lalu daftarkan di js/data.js pada bagian portfolio -> gallery: [...].
